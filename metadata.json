@@ -1,0 +1,6 @@
+{
+  "name": "2026 월드컵 일차함수 시뮬레이터",
+  "description": "2026년 월드컵 경기 데이터와 일차함수 그래프를 연동하여 선수들의 이동 경로와 예상 득점 확률을 시각화하고 학습하는 에듀테인먼트 시뮬레이터입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
